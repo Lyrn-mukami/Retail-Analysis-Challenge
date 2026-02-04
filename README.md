@@ -60,5 +60,7 @@ The Power BI dashboard enables users to:
 - DAX (Measures & KPIs)
 - GitHub (Version Control & Documentation)
 
+#### Link to Report 
+[Dashboard](https://app.powerbi.com/groups/me/reports/2b898835-6bd5-4700-8580-cc476aae59d3/b30d7f2d27b6eb20a06c?experience=power-bi&redirectedFromSignup=1)
 
 
